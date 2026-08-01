@@ -5,6 +5,7 @@ export {
   type ModelPricing,
   type SupportedProvider,
   type SupportedChatModel,
+  type SupportedChatModelDefinition,
   type SupportedChatModelId,
 } from "./models";
 

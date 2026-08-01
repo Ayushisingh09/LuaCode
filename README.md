@@ -57,7 +57,7 @@ git checkout 07-tool-calling  # example: jump to tool calling
 - **Plan and Build Modes** - Use read-only planning tools or enable write, edit, and shell execution tools for implementation
 - **Streaming Responses** - Stream model output through the AI SDK with persisted session history
 - **Local Project Tools** - Read files, list directories, glob, grep, write files, edit files, and run shell commands inside the current project
-- **Multi-Model Support** - Use supported Anthropic and OpenAI chat models from a shared model registry
+- **Multi-Model Support** - Use supported Anthropic, OpenAI, Gemini, DeepSeek, Groq, Mistral, Qwen, and other chat models from a shared model registry
 - **Persistent Sessions** - Store authenticated user sessions and messages in Postgres via Prisma
 - **Clerk OAuth** - Authenticate the CLI through a browser-based Clerk OAuth flow
 - **Usage Billing** - Meter AI usage as credits through Polar before allowing session and chat actions
@@ -94,6 +94,15 @@ DATABASE_URL=
 
 ANTHROPIC_API_KEY=
 OPENAI_API_KEY=
+GOOGLE_GENERATIVE_AI_API_KEY=
+DEEPSEEK_API_KEY=
+GROQ_API_KEY=
+MISTRAL_API_KEY=
+DASHSCOPE_API_KEY=
+CEREBRAS_API_KEY=
+OPENROUTER_API_KEY=
+TOGETHERAI_API_KEY=
+HUGGINGFACE_API_KEY=
 
 CLERK_FRONTEND_API=
 CLERK_OAUTH_CLIENT_SECRET=
