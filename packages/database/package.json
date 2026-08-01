@@ -7,7 +7,12 @@
     "./client": "./src/client.ts"
   },
   "scripts": {
-    "db:generate": "bunx prisma generate"
+    "db:generate": "bunx prisma generate",
+    "db:create": "bunx prisma migrate dev --name init",
+    "db:migrate": "bunx prisma migrate dev",
+    "db:deploy": "bunx prisma migrate deploy",
+    "db:push": "bunx prisma db push",
+    "db:reset": "bunx prisma migrate reset --force"
   },
   "devDependencies": {
     "@types/node": "^25.5.2",
