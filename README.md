@@ -190,10 +190,26 @@ The CLI upgrade flow calls `/billing/checkout`, which opens a Polar checkout URL
 Generate the Prisma client:
 
 ```bash
-bun run --cwd packages/database db:generate
+bun run db:generate
 ```
 
-Apply your Prisma schema to the configured Postgres database using your preferred Prisma workflow.
+Apply your Prisma schema to the configured Postgres database:
+
+```bash
+# Create the initial migration and apply it (fresh database)
+bun run db:create
+
+# Create a new migration from schema changes and apply it
+bun run db:migrate
+
+# Apply pending migrations without creating new ones (safe for production)
+bun run db:deploy
+
+# Sync the schema directly without migrations (no migration files)
+bun run db:push
+```
+
+> Note: The Prisma CLI strips `channel_binding=require` from `DATABASE_URL` automatically (see `packages/database/prisma.config.ts`), so migrations work even though the runtime `pg` adapter needs that parameter.
 
 ### 6. Run the server
 
